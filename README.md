@@ -14,7 +14,7 @@ Dynamic Island is a Windows desktop widget that shows local prayer times and let
 
 ## Install
 
-1. [Download the v3.2.2 release ZIP for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.2.2/Dynamic-Island-3.2.2-Windows-x64.zip).
+1. Open the [latest release](https://github.com/AhmedSh3ir/Dynamic-Island/releases/latest). Under **Assets**, download the file ending in `-Windows-x64.zip`.
 2. Extract the ZIP.
 3. Run `island.exe`. Keep the `sounds` folder beside it.
 4. Allow location access or set your location manually for local prayer times.
@@ -33,4 +33,4 @@ Right-click the island and uncheck **التشغيل مع الويندوز**.
 
 ## About this repository
 
-This repository distributes the Windows build only. Use the Windows ZIP linked above. GitHub's automatic source archives contain only this README.
+This repository distributes the Windows build only. GitHub's automatic source archives contain only this README.
