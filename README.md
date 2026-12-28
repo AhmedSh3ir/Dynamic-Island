@@ -8,7 +8,7 @@ Control playback, adjust app volume and check the next prayer time from a compac
   <img src="screenshots/compact.png" width="310" alt="Compact Graphite island showing the next prayer, countdown and clock"><br>
   <img src="screenshots/graphite.png" width="420" alt="Expanded Graphite island with the prayer schedule, playback controls and app volume">
 </p>
-<p align="center"><sub>Graphite · Compact and expanded views from version 3.6.2 with sample data</sub></p>
+<p align="center"><sub>Graphite · 3.6.3 preview with sample data. The public download is 3.6.2.</sub></p>
 
 ## Getting started
 
@@ -36,9 +36,11 @@ Graphite highlights the next prayer and the play/pause button in warm gold. The 
 
 ## Playback and volume
 
-<p align="center"><img src="screenshots/players.png" width="395" alt="Amethyst theme with separate Spotify and Chrome playback controls and a volume slider"></p>
+<p align="center"><img src="screenshots/players.png" width="420" alt="Amethyst theme with separate Spotify and Chrome playback controls and a volume slider"></p>
 
 Each supported player gets its own controls. Drag the timeline and release to seek. The timeline appears when the player supports seeking.
+
+In the 3.6.3 preview above, the app name comes first. **Spotify 1/2** means Spotify is selected out of two active audio sessions. The bar under the prayer schedule shows how much time has passed since the previous prayer.
 
 The volume row also works with apps that have no playback controls. Click the app name to cycle through active audio sessions. Drag the slider or scroll over the row to change volume by two percentage points per wheel notch. Windows may remember this level for the app.
 
