@@ -4,6 +4,12 @@ Control playback, adjust app volume and check the next prayer time from a compac
 
 **[Download 3.6.2 for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.2/Dynamic-Island-3.6.2-Windows-x64.zip)** · [Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.2)
 
+<p align="center">
+  <img src="screenshots/compact.png" width="310" alt="Compact Graphite island showing the next prayer, countdown and clock"><br>
+  <img src="screenshots/graphite.png" width="420" alt="Expanded Graphite island with the prayer schedule, playback controls and app volume">
+</p>
+<p align="center"><sub>Graphite · Compact and expanded views from version 3.6.2 with sample data</sub></p>
+
 ## Getting started
 
 1. Extract the Windows ZIP to a writable folder and run `island.exe`. Keep the `sounds` folder beside it.
@@ -30,11 +36,15 @@ Graphite highlights the next prayer and the play/pause button in warm gold. The 
 
 ## Playback and volume
 
+<p align="center"><img src="screenshots/players.png" width="395" alt="Amethyst theme with separate Spotify and Chrome playback controls and a volume slider"></p>
+
 Each supported player gets its own controls. Drag the timeline and release to seek. The timeline appears when the player supports seeking.
 
 The volume row also works with apps that have no playback controls. Click the app name to cycle through active audio sessions. Drag the slider or scroll over the row to change volume by two percentage points per wheel notch. Windows may remember this level for the app.
 
 ## Screenshots and recording
+
+<p align="center"><img src="screenshots/recorder.png" width="460" alt="Recording toolbar with separate microphone and system audio levels, pause and stop"></p>
 
 Right-click the island to capture the display it sits on. The capture menu also opens your saved files.
 
@@ -57,6 +67,8 @@ Check the resulting times against your local prayer schedule.
 
 ## Desktop preferences
 
+<p align="center"><img src="screenshots/preferences.png" width="410" alt="Eight themes, adhan volume, quiet hours and widget size"></p>
+
 Click the tray moon to choose a theme and compact sizing. CPU and RAM readings are optional. New installations start automatically at sign-in. Right-click the island and uncheck **التشغيل مع الويندوز** to turn this off.
 
 
@@ -64,4 +76,4 @@ Click the tray moon to choose a theme and compact sizing. CPU and RAM readings a
 
 Windows 10 version 1809 or newer, x64. Windows N editions need the Media Feature Pack for recording. To record your microphone, allow microphone access for desktop apps.
 
-This repository distributes the Windows build only. Choose the Windows x64 ZIP under Releases. GitHub’s automatic source archives contain repository documentation.
+This repository distributes the Windows build only. Choose the Windows x64 ZIP under Releases. GitHub’s automatic source archives contain the README and screenshots.
