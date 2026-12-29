@@ -2,7 +2,7 @@
 
 Control playback, adjust app volume and check the next prayer time from a compact widget that sits above your desktop. Expand it for more controls or move it out of the way when it covers a tab.
 
-**[Download 3.6.2 for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.2/Dynamic-Island-3.6.2-Windows-x64.zip)** · [Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.2)
+**[Download 3.6.3 for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.3/Dynamic-Island-3.6.3-Windows-x64.zip)** · [Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.3)
 
 <p align="center">
   <img src="screenshots/compact.png" width="310" alt="Compact Graphite island showing the next prayer, countdown and clock"><br>
