@@ -42,7 +42,7 @@ Graphite highlights the next prayer and the play/pause button in warm gold. The 
 
 Each supported player gets its own controls. Drag the timeline and release to seek. The timeline appears when the player supports seeking.
 
-The app name comes first in the volume row. **Spotify 1/2** means Spotify is selected out of two active audio sessions. The bar under the prayer schedule shows how much time has passed since the previous prayer.
+The app name comes first in the volume row. **Spotify 1/2** means Spotify is selected out of two active audio sessions. The index appears only when Windows reports more than one active audio session, while the percentage shows the selected app's volume. The bar under the prayer schedule shows how much time has passed since the previous prayer.
 
 The volume row also works with apps that have no playback controls. Click the app name to cycle through active audio sessions. Drag the slider or scroll over the row to change volume by two percentage points per wheel notch. Windows may remember this level for the app.
 
@@ -81,3 +81,9 @@ Click the tray moon to choose a theme and compact sizing. CPU and RAM readings a
 Windows 10 version 1809 or newer, x64. Windows N editions need the Media Feature Pack for recording. To record your microphone, allow microphone access for desktop apps.
 
 This repository distributes the Windows build only. Choose the Windows x64 ZIP under Releases. GitHub’s automatic source archives contain the README and screenshots.
+
+License: free to use; see LICENSE.
+
+## Credits
+
+The adhan audio bundled in the release (`sounds/adhan.mp3`) is recited by Mishary Rashid Alafasy.
