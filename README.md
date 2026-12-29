@@ -2,7 +2,7 @@
 
 Control playback, adjust app volume and check the next prayer time from a compact widget that sits above your desktop. Expand it for more controls or move it out of the way when it covers a tab.
 
-**[Download 3.6.3 for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.3/Dynamic-Island-3.6.3-Windows-x64.zip)** · [Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.3)
+**[Download 3.6.4 for Windows x64](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.4/Dynamic-Island-3.6.4-Windows-x64.zip)** · [Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.4)
 
 <p align="center">
   <img src="screenshots/compact.png" width="310" alt="Compact Graphite island showing the next prayer, countdown and clock"><br>
@@ -10,7 +10,7 @@ Control playback, adjust app volume and check the next prayer time from a compac
 </p>
 <p align="center"><sub>Graphite · Compact and expanded views in 3.6.3 with sample data.</sub></p>
 
-**[What’s new in 3.6.3](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.3)** · A dedicated font improves the placement of Arabic vowel marks in dhikr. The audio row shows the app name before its position in the list, and **الوقت المنقضي** labels the elapsed time between prayers.
+**[What’s new in 3.6.4](https://github.com/AhmedSh3ir/Dynamic-Island/releases/tag/v3.6.4)** · The timeline stays at the live edge on KICK in Brave. Drag left to rewind one step. The widget also checks the media title before seeking when tabs switch.
 
 ## Getting started
 
@@ -40,7 +40,7 @@ Graphite highlights the next prayer and the play/pause button in warm gold. The 
 
 <p align="center"><img src="screenshots/players.png" width="420" alt="Amethyst theme with separate Spotify and Chrome playback controls and a volume slider"></p>
 
-Each supported player gets its own controls. Drag the timeline and release to seek. The timeline appears when the player supports seeking.
+Each supported player gets its own controls. Drag the timeline and release to seek. For KICK in Brave, keep the tab in front and focus the video before dragging back from live. The player sets the rewind step and determines how far you can seek through Windows.
 
 The app name comes first in the volume row. **Spotify 1/2** means Spotify is selected out of two active audio sessions. The index appears only when Windows reports more than one active audio session, while the percentage shows the selected app's volume. The bar under the prayer schedule shows how much time has passed since the previous prayer.
 
